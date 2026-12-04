@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JULIO SAVI</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5fff7;
+      color: #183c25;
+    }
+    header {
+      background: #087b3b;
+      color: white;
+      padding: 22px 16px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { margin-bottom: 0; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px;
+      background: white;
+    }
+    nav button {
+      border: 0;
+      background: #e0f3e6;
+      color: #087b3b;
+      padding: 10px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    main { padding: 18px; max-width: 700px; margin: auto; }
+    .welcome {
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px #00000010;
+    }
+    .section {
+      margin-top: 18px;
+      background: white;
+      padding: 18px;
+      border-radius: 14px;
+    }
+    .section h2 { color: #087b3b; }
+    .item {
+      padding: 12px;
+      margin: 8px 0;
+      background: #f0faf3;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #54715d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JULIO SAVI</h1>
+    <p>La musique gospel, les vidéos chrétiennes et la Bible</p>
+  </header>
+
+  <nav>
+    <button onclick="showSection('accueil')">Accueil</button>
+    <button onclick="showSection('musique')">Musique</button>
+    <button onclick="showSection('videos')">Vidéos</button>
+    <button onclick="showSection('bible')">La Bible</button>
+    <button onclick="showSection('favoris')">Favoris</button>
+  </nav>
+
+  <main>
+    <section id="accueil" class="section">
+      <div class="welcome">
+        <h2>Bienvenue sur JULIO SAVI</h2>
+        <p>Élevons ensemble le nom de Jésus-Christ par la louange, la parole et la méditation biblique.</p>
+        <p>Que Dieu vous bénisse !</p>
+      </div>
+    </section>
+
+    <section id="musique" class="section" hidden>
+      <h2>🎵 Musique gospel</h2>
+      <div class="item">Je t'adore mon Dieu</div>
+      <p>Les chansons gospel seront ajoutées ici.</p>
+    </section>
+
+    <section id="videos" class="section" hidden>
+      <h2>📺 Vidéos chrétiennes</h2>
+      <p>Les prédications et vidéos chrétiennes seront ajoutées ici.</p>
+    </section>
+
+    <section id="bible" class="section" hidden>
+      <h2>📖 La Bible</h2>
+      <h3>Psaume 23</h3>
+      <p>L'Éternel est mon berger : je ne manquerai de rien.</p>
+      <p>Il me fait reposer dans de verts pâturages, il me dirige près des eaux paisibles.</p>
+    </section>
+
+    <section id="favoris" class="section" hidden>
+      <h2>❤️ Mes favoris</h2>
+      <p>Retrouve ici tes contenus favoris.</p>
+    </section>
+  </main>
+
+  <footer>
+    JULIO SAVI © 2026 — Jésus-Christ est Seigneur
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll("main section").forEach(section => {
+        section.hidden = section.id !== id;
+      });
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>
