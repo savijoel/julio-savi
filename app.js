@@ -203,7 +203,8 @@ onAuthStateChanged(auth, async (user) => {
     } else {
       showMessage(
         "Connecté : " + user.email +
-        " | Profil Firestore introuvable."
+        " | UID utilisé : " + user.uid +
+" | Profil Firestore introuvable."
       );
     }
   } catch (error) {
